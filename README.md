@@ -1,12 +1,10 @@
 <h2 align="center">Welcome to my GitHub profile!</h2>
 <p align="center">“Others inspire us, information feeds us, practice improves our performance, but we need quiet time to figure things out, to emerge with new discoveries, to unearth original answers.” ~ Ester Bucholz</p>
 
-##  <div> <img width="100" src="https://media.tenor.com/images/1170597818a37a7c6e3e1d4baeb6e2eb/tenor.gif"> </div>I'm Chie, how you doin'?
+##  <div> <img width="100" src="https://media.tenor.com/images/1170597818a37a7c6e3e1d4baeb6e2eb/tenor.gif"> </div>I'm Chie, how you doin'? 
 
-- 🔭 I’m currently working on something cool. 
-- ⚡ Connect with me: [LinkedIn](https://www.linkedin.com/in/raycille-dimla)
-- 🌱 I’m currently learning Accelerated ES6 JavaScript 
-- ✨ Here's a personal project I developed while learning web development: [Simple Guitar & Ukulele Tabs Generator](https://www.omusiclab.com/)
+- ⚡ Connect with me: [LinkedIn](https://www.linkedin.com/in/raycille-dimla) 
+- 🌱 Here's a passion project I've developed while learning web development: [Simple Guitar & Ukulele Tabs Generator](https://www.omusiclab.com/) 
 
 <!-- TEMPLATE 
 
