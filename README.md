@@ -33,7 +33,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><figure><blockquote cite="https://tr.ee/chied_blogsite">We may pursue reliability in a career, but making music fuels the soul — it’s what keeps us going. </blockquote>
+<td colspan="3"><figure><blockquote cite="https://tr.ee/chied_blogsite">Work asks a lot of the mind; for some of us, making music gently fuels the soul and brings back the balance. </blockquote>
   <figcaption>— just a thought (2026)</figcaption>
 </figure>
 </td>
