@@ -3,7 +3,7 @@
 <table align="center">
 <tbody>
 <tr>
-<td rowspan="4" align="center"><img width="115" src="https://media.tenor.com/images/1170597818a37a7c6e3e1d4baeb6e2eb/tenor.gif"></td>
+<td rowspan="4" align="center"><img width="115" src="https://i.ibb.co/cXYCStGP/58a8d9e7-1f2b-4190-9646-95f15683c9c2.gif"></td>
 <td>↗ Connect: </td>
 <td><a href="https://tr.ee/raycilled_linkedin" target="_blank">LinkedIn</a></td>
 </tr>
